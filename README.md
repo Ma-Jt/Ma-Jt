@@ -21,4 +21,16 @@
 
 ---
 
+## 新作 · [雨线 RAINLINE 7K43](https://github.com/Ma-Jt/rainline-7k43)
+
+[![雨线 7K43 · 点此进入时代广场](https://raw.githubusercontent.com/Ma-Jt/rainline-7k43/v1.0.0/showcase/cover.jpg)](https://ma-jt.github.io/rainline-7k43/)
+
+**十二年后，那辆停在斑马线旁的出租车，又收到了一张派单。**
+
+留下十二秒的雨影，赶在信号消失前打开地铁泵闸。再往前，红桌边有辆和你车号一样的玩具车。通关后可挑战 45 道夜间光门，也可以开着小黄车跑完九站。
+
+**[在线试玩 ↗](https://ma-jt.github.io/rainline-7k43/)**　·　[42 秒实机短片](https://ma-jt.github.io/rainline-7k43/film.html)　·　[轻量版 HTML ↓](https://github.com/Ma-Jt/rainline-7k43/releases/download/v1.0.0/Rainline-7K43-Lite.html)　·　[Mac ↓](https://github.com/Ma-Jt/rainline-7k43/releases/download/v1.0.0/Rainline-7K43-v1.0.0-macOS-Apple-Silicon.zip)　·　[Windows ↓](https://github.com/Ma-Jt/rainline-7k43/releases/download/v1.0.0/Rainline-7K43-v1.0.0-Windows-x64.zip)
+
+---
+
 **[浏览全部作品与研究](https://github.com/Ma-Jt/project-catalog)**　·　[漫游](https://github.com/Ma-Jt/project-catalog#漫游)　·　[游戏](https://github.com/Ma-Jt/project-catalog#游戏)　·　[建筑与微景观](https://github.com/Ma-Jt/project-catalog#建筑与微景观)　·　[Blender](https://github.com/Ma-Jt/project-catalog#blender)　·　[科研](https://github.com/Ma-Jt/project-catalog#科研)　·　[数学科普](https://github.com/Ma-Jt/project-catalog#数学科普)
